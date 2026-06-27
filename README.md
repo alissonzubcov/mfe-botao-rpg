@@ -7,3 +7,8 @@ A ideia central é demonstrar como um módulo independente pode ser exposto e co
 ## Objetivo
 
 Mostrar de forma prática como estruturar um micro frontend com Angular e Module Federation, destacando o conceito de compartilhamento de componentes entre projetos distintos.
+
+
+Screenshots
+----------
+![source](screenshots/show.png)
